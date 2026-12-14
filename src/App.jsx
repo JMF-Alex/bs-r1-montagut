@@ -1,8 +1,12 @@
+import Navbar from './components/Navbar.jsx'
+import Hero from './components/Hero.jsx'
+
 function App() {
   return (
-    <div className="container py-5">
-      <h1 className="text-primary">Portfolio</h1>
-    </div>
+    <>
+      <Navbar />
+      <Hero />
+    </>
   )
 }
 
