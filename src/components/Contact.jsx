@@ -13,6 +13,7 @@ function Contact() {
               href="mailto:ada@example.com"
               className="btn btn-primary btn-lg"
             >
+              <i className="bi bi-envelope-fill me-2"></i>
               ada@example.com
             </a>
           </div>

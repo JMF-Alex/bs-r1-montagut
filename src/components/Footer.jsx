@@ -1,7 +1,7 @@
 const socials = [
-  { name: 'GitHub', url: 'https://github.com' },
-  { name: 'LinkedIn', url: 'https://www.linkedin.com' },
-  { name: 'Twitter', url: 'https://twitter.com' },
+  { name: 'GitHub', icon: 'bi-github', url: 'https://github.com' },
+  { name: 'LinkedIn', icon: 'bi-linkedin', url: 'https://www.linkedin.com' },
+  { name: 'Twitter', icon: 'bi-twitter-x', url: 'https://twitter.com' },
 ]
 
 const year = new Date().getFullYear()
@@ -23,6 +23,7 @@ function Footer() {
                 rel="noreferrer"
                 className="text-white-50 text-decoration-none ms-md-3 mx-2 mx-md-0"
               >
+                <i className={`bi ${social.icon} me-1`}></i>
                 {social.name}
               </a>
             ))}

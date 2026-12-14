@@ -6,7 +6,7 @@ const links = [
   { id: 'contact', label: 'Contact' },
 ]
 
-function Navbar() {
+function Navbar({ theme, onToggleTheme }) {
   return (
     <nav className="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
       <div className="container">
@@ -34,6 +34,14 @@ function Navbar() {
               </li>
             ))}
           </ul>
+          <button
+            type="button"
+            className="btn btn-outline-light ms-lg-3 mt-2 mt-lg-0"
+            onClick={onToggleTheme}
+            aria-label="Toggle dark mode"
+          >
+            <i className={`bi ${theme === 'light' ? 'bi-moon-stars-fill' : 'bi-sun-fill'}`}></i>
+          </button>
         </div>
       </div>
     </nav>
